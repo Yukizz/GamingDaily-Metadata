@@ -1,0 +1,1753 @@
+{
+ "games": [
+  {
+   "id": "dlc-370700",
+   "igdbId": "370700",
+   "name": "House Flipper 2: Pets",
+   "summary": "House Flipper 2 is getting rowdy! With dozens of pets to choose from, you can now adopt your new best friend. Let them accompany you during the pet-centered jobs or relax by petting them with your friends in the Co-op!",
+   "cover": {
+    "imageId": "coaky1"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "2026",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "House Flipper 2",
+   "igdbUrl": "https://www.igdb.com/games/house-flipper-2-pets"
+  },
+  {
+   "id": "dlc-375149",
+   "igdbId": "375149",
+   "name": "Street Fighter 6: Additional Character - Alex & Outfit 2",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch 2"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Dec 31, 2026",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Street Fighter 6",
+   "igdbUrl": "https://www.igdb.com/games/street-fighter-6-additional-character-alex-and-outfit-2"
+  },
+  {
+   "id": "dlc-375178",
+   "igdbId": "375178",
+   "name": "Cardfight!! Vanguard: Dear Days 2 - Card Unlock Vol.8",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Dec 31, 2026",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Cardfight!! Vanguard: Dear Days 2",
+   "igdbUrl": "https://www.igdb.com/games/cardfight-vanguard-dear-days-2-card-unlock-vol-dot-8"
+  },
+  {
+   "id": "dlc-375179",
+   "igdbId": "375179",
+   "name": "Cardfight!! Vanguard: Dear Days 2 - Card Unlock Vol.7",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Dec 31, 2026",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Cardfight!! Vanguard: Dear Days 2",
+   "igdbUrl": "https://www.igdb.com/games/cardfight-vanguard-dear-days-2-card-unlock-vol-dot-7"
+  },
+  {
+   "id": "dlc-375180",
+   "igdbId": "375180",
+   "name": "Cardfight!! Vanguard: Dear Days 2 - Card Unlock Vol.6",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Dec 31, 2026",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Cardfight!! Vanguard: Dear Days 2",
+   "igdbUrl": "https://www.igdb.com/games/cardfight-vanguard-dear-days-2-card-unlock-vol-dot-6"
+  },
+  {
+   "id": "dlc-381783",
+   "igdbId": "381783",
+   "name": "Contraband Police - Crimson Fall",
+   "summary": "It is the year 1983, a month has passed since the end of the Great War. The situation in the territories of the former Republic of Kagastam remains tense. The remnants of General Morin's army are engaged in bloody battles with representatives of the new regime. As an experienced war veteran, you are appointed as the commander of an outpost located at the very heart of the ongoing conflict.",
+   "cover": {
+    "imageId": "cobl5i"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Q4 2026",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Contraband Police",
+   "igdbUrl": "https://www.igdb.com/games/contraband-police-crimson-fall"
+  },
+  {
+   "id": "dlc-386569",
+   "igdbId": "386569",
+   "name": "Clue/Cluedo: Clue: Winter Crime Scene",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Dec 31, 2026",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Clue/Cluedo",
+   "igdbUrl": "https://www.igdb.com/games/clue-winter-crime-scene"
+  },
+  {
+   "id": "dlc-396083",
+   "igdbId": "396083",
+   "name": "Crime Scene Cleaner: Biohazard",
+   "summary": "Step into a world of toxic conspiracies and industrial sabotage in Crime Scene Cleaner: Biohazard. An ambitious fuel baron has unleashed a dangerous “miracle” fuel – Chernoxide – claiming it will revolutionize the American fuel market forever. The substance, however, is highly toxic, and when radical eco-terrorists sabotage the baron’s operations, radioactive chaos spreads across the city. Your job is to clean up the aftermath, stop the contamination, and hide the true dangers of Chernoxide from",
+   "cover": {
+    "imageId": "coct1h"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Q4 2026",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Crime Scene Cleaner",
+   "igdbUrl": "https://www.igdb.com/games/crime-scene-cleaner-biohazard"
+  },
+  {
+   "id": "dlc-406179",
+   "igdbId": "406179",
+   "name": "The Obsessive Shadow: Chapter 2",
+   "summary": "Something sinister stirs on Old Diamond Drive. 16 year old Justin, armed only with a flashlight and camcorder, takes a dare to spend the night. As shadows close in, he realizes escape isn't possible, and he's not alone. Witness the horrors of the past as you explore the ruins of what once thrived...",
+   "cover": {
+    "imageId": "coc8gc"
+   },
+   "platforms": [
+    {
+     "name": "Meta Quest 2"
+    },
+    {
+     "name": "PlayStation VR2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "SteamVR"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "2026",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "The Obsessive Shadow",
+   "igdbUrl": "https://www.igdb.com/games/the-obsessive-shadow-chapter-2"
+  },
+  {
+   "id": "dlc-411170",
+   "igdbId": "411170",
+   "name": "Star Trek: Voyager - Across the Unknown: DLC 4",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1798675200000,
+    "human": "Q4 2026",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Star Trek: Voyager - Across the Unknown",
+   "igdbUrl": "https://www.igdb.com/games/star-trek-voyager-across-the-unknown-dlc-4"
+  },
+  {
+   "id": "dlc-431850",
+   "igdbId": "431850",
+   "name": "Guild Wars: Reforged: Guild Wars: Afterlife",
+   "summary": "In Guild Wars Afterlife, you are called to the isle of Xotecha, deep within the Mists, to join the Order of the Moonless Night. The Order watches over the Unformed, a jungle of shared dreams where memory is made manifest. It is here where they serve as shepherds for wayward spirits guiding them toward reconciliation with any unresolved tragedies and regret from their lives. Any spirit who lingers in their anguish for too long risks being overtaken by their pain, causing a terrible transformation",
+   "cover": {
+    "imageId": "codlsy"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1799798400000,
+    "human": "Jan 13, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Guild Wars: Reforged",
+   "igdbUrl": "https://www.igdb.com/games/guild-wars-afterlife"
+  },
+  {
+   "id": "dlc-411172",
+   "igdbId": "411172",
+   "name": "Wingspan: Bird Pack - Birds of the U.S.A.",
+   "summary": "Expand your wildlife preserve with Wingspan Bird Pack: Birds of the U.S.A.! Discover 25 bird cards, grow your collection, and unlock a unique player portrait.",
+   "cover": {
+    "imageId": "codhvv"
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1799971200000,
+    "human": "Jan 15, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Wingspan",
+   "igdbUrl": "https://www.igdb.com/games/wingspan-bird-pack-birds-of-the-usa"
+  },
+  {
+   "id": "dlc-422303",
+   "igdbId": "422303",
+   "name": "Forza Horizon 6: Racers Paradise",
+   "summary": "Discover Okinawa, a tropical racer's paradise and Forza Horizon's largest expansion map yet, in an exhilarating celebration of light and speed! Win your place at the top of four diverse Racing Scenes to earn the right to challenge the Island Boss, played by Sung Kang. Make a name for yourself in an all-new campaign, as you embark on breathtaking drives across the sparkling Reef Coast, dense Tropical Forest, lush Farmlands, and the bright neon-lit city of Naha.",
+   "cover": {
+    "imageId": "codxcx"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1800489600000,
+    "human": "Jan 21, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Forza Horizon 6",
+   "igdbUrl": "https://www.igdb.com/games/forza-horizon-6-racers-paradise"
+  },
+  {
+   "id": "dlc-404720",
+   "igdbId": "404720",
+   "name": "Street Fighter 6: Year 4 - Tifa",
+   "summary": "From the Final Fantasy VII Remake Series, Premium Heart, Tifa brings her fighting spirit into the world of Street Fighter!",
+   "cover": {
+    "imageId": "codxdr"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1800921600000,
+    "human": "Jan 26, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Street Fighter 6",
+   "igdbUrl": "https://www.igdb.com/games/street-fighter-6-year-4-tifa"
+  },
+  {
+   "id": "dlc-435716",
+   "igdbId": "435716",
+   "name": "Vampire Survivors: Final Update",
+   "summary": "Adventure awaits the Survivors in the world of Terraria! Battle hordes of monsters, collect Biome Souls to unlock new weapon evolutions based on the Soul types you gather. Help the locals rebuild ruined houses and settle in. There goes the neighbourhood.",
+   "cover": {
+    "imageId": "codys7"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1801440000000,
+    "human": "Feb 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Vampire Survivors",
+   "igdbUrl": "https://www.igdb.com/games/vampire-survivors-final-update"
+  },
+  {
+   "id": "dlc-435759",
+   "igdbId": "435759",
+   "name": "Be Missed and Remembered: The Letter from Mayoiga - DLC 01",
+   "summary": "",
+   "cover": {
+    "imageId": "codyth"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1801440000000,
+    "human": "Feb 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Be Missed and Remembered: The Letter from Mayoiga",
+   "igdbUrl": "https://www.igdb.com/games/be-missed-and-remembered-the-letter-from-mayoiga-dlc-01"
+  },
+  {
+   "id": "dlc-435761",
+   "igdbId": "435761",
+   "name": "Be Missed and Remembered: The Letter from Mayoiga - DLC 02",
+   "summary": "",
+   "cover": {
+    "imageId": "codytn"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1801440000000,
+    "human": "Feb 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Be Missed and Remembered: The Letter from Mayoiga",
+   "igdbUrl": "https://www.igdb.com/games/be-missed-and-remembered-the-letter-from-mayoiga-dlc-02"
+  },
+  {
+   "id": "dlc-435762",
+   "igdbId": "435762",
+   "name": "Be Missed and Remembered: The Letter from Mayoiga - DLC 03",
+   "summary": "",
+   "cover": {
+    "imageId": "codyto"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1801440000000,
+    "human": "Feb 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Be Missed and Remembered: The Letter from Mayoiga",
+   "igdbUrl": "https://www.igdb.com/games/be-missed-and-remembered-the-letter-from-mayoiga-dlc-03"
+  },
+  {
+   "id": "dlc-436426",
+   "igdbId": "436426",
+   "name": "007 First Light: Crown of Aleph",
+   "summary": "Since Bond's last visit to Aleph, MI6 and Bawma have kept up a fragile alliance. With THEIA gone, MI6 is scrambling to rebuild its intelligence network on the ground, and Bawma has connections everywhere. So when the Pirate King asks for Bond personally to help with a sensitive matter, MI6 sees a unique opportunity. In return, Bawma offers something MI6 badly wants: a lead on Isola Vale, who has been missing since the finale of 007 First Light.\n\nOn paper, Bond's task is simple: find out who is t",
+   "cover": {
+    "imageId": "codzmu"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1801440000000,
+    "human": "Feb 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "007 First Light",
+   "igdbUrl": "https://www.igdb.com/games/007-first-light-crown-of-aleph"
+  },
+  {
+   "id": "dlc-418410",
+   "igdbId": "418410",
+   "name": "The Magical Girl Childhood Friend Lives Next Door: After Story",
+   "summary": "",
+   "cover": {
+    "imageId": "cocx59"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1801872000000,
+    "human": "Feb 06, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "The Magical Girl Childhood Friend Lives Next Door",
+   "igdbUrl": "https://www.igdb.com/games/the-magical-girl-childhood-friend-lives-next-door-after-story"
+  },
+  {
+   "id": "dlc-401468",
+   "igdbId": "401468",
+   "name": "Mouse: P.I. For Hire - The Invincible Trio",
+   "summary": "A brand new adventure for Jack Pepper awaits in the first Story DLC for MOUSE: P.I. For Hire…",
+   "cover": {
+    "imageId": "coduk4"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1802217600000,
+    "human": "Feb 10, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Mouse: P.I. For Hire",
+   "igdbUrl": "https://www.igdb.com/games/mouse-pi-for-hire-the-invincible-trio"
+  },
+  {
+   "id": "dlc-399337",
+   "igdbId": "399337",
+   "name": "Final Fantasy XIV Online: Final Fantasy XIV: Evercold",
+   "summary": "Prepare for Evercold, the sixth expansion pack in the ever‑expanding world of Final Fantasy XIV Online.",
+   "cover": {
+    "imageId": "cockjo"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    },
+    {
+     "name": "Mac"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1803340800000,
+    "human": "Feb 23, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Final Fantasy XIV Online",
+   "igdbUrl": "https://www.igdb.com/games/final-fantasy-xiv-evercold"
+  },
+  {
+   "id": "dlc-397883",
+   "igdbId": "397883",
+   "name": "Hexceed: Alphard",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1803513600000,
+    "human": "Feb 25, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Hexceed",
+   "igdbUrl": "https://www.igdb.com/games/hexceed-alphard"
+  },
+  {
+   "id": "dlc-436536",
+   "igdbId": "436536",
+   "name": "Happy Weekend Mini Fandisc Vol.01: Shiina Yuki & Hanasaki Koharu",
+   "summary": "",
+   "cover": {
+    "imageId": "codzre"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1803600000000,
+    "human": "Feb 26, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Happy Weekend",
+   "igdbUrl": "https://www.igdb.com/games/happy-weekend-mini-fandisc-vol-dot-01-shiina-yuki-and-hanasaki-koharu"
+  },
+  {
+   "id": "dlc-439019",
+   "igdbId": "439019",
+   "name": "Rail Route: Cargo Management",
+   "summary": "Run freight next to your passenger trains. Open industries on any Endless map, buy locos and cars, and carry coal, oil, stone and logs to mills and plants that turn them into goods worth more. Trade across the border, then automate your freight.",
+   "cover": {
+    "imageId": "coe2ko"
+   },
+   "platforms": [
+    {
+     "name": "Linux"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "Mac"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1805241600000,
+    "human": "Mar 17, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Rail Route",
+   "igdbUrl": "https://www.igdb.com/games/rail-route-cargo-management"
+  },
+  {
+   "id": "dlc-434476",
+   "igdbId": "434476",
+   "name": "Resident Evil Requiem: Echoes of Spencer",
+   "summary": "Echoes of Spencer follows the mission of the young Hound Wolf Squad member Canine. Facing nearly insurmountable odds, each step is a fight for his life as the stage is set for the events leading up to Resident Evil Requiem.",
+   "cover": {
+    "imageId": "coe1cz"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1805414400000,
+    "human": "Mar 19, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Resident Evil Requiem",
+   "igdbUrl": "https://www.igdb.com/games/resident-evil-requiem-echoes-of-spencer"
+  },
+  {
+   "id": "dlc-429871",
+   "igdbId": "429871",
+   "name": "Seifuku Kanojo 3: Free DLC Act.6 - Yahiro Misa",
+   "summary": "The second free Seifuku Kanojo 3 DLC and sixth overall for the Seifuku Kanojo series. This one focus on Yahiro Misa.",
+   "cover": {
+    "imageId": "coddt2"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1805932800000,
+    "human": "Mar 25, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Seifuku Kanojo 3",
+   "igdbUrl": "https://www.igdb.com/games/seifuku-kanojo-3-free-dlc-act-dot-6-yahiro-misa"
+  },
+  {
+   "id": "dlc-389218",
+   "igdbId": "389218",
+   "name": "Tekken 8: Yujiro Hanma",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Tekken 8",
+   "igdbUrl": "https://www.igdb.com/games/tekken-8-yujiro-hanma"
+  },
+  {
+   "id": "dlc-389219",
+   "igdbId": "389219",
+   "name": "Tekken 8: Subsea Lockdown",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Tekken 8",
+   "igdbUrl": "https://www.igdb.com/games/tekken-8-subsea-lockdown"
+  },
+  {
+   "id": "dlc-395673",
+   "igdbId": "395673",
+   "name": "Reanimal: The Expanded World - Chapter 3",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Reanimal",
+   "igdbUrl": "https://www.igdb.com/games/reanimal-the-expanded-world-chapter-3"
+  },
+  {
+   "id": "dlc-397684",
+   "igdbId": "397684",
+   "name": "SnowRunner: Season 20",
+   "summary": "Season 20 of Snowrunner. Included in the Year 5 Pass. Requires the base game SnowRunner to run.",
+   "cover": {
+    "imageId": "cobxhu"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    },
+    {
+     "name": "Xbox One"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "SnowRunner",
+   "igdbUrl": "https://www.igdb.com/games/snowrunner-season-20"
+  },
+  {
+   "id": "dlc-422262",
+   "igdbId": "422262",
+   "name": "Dave the Diver: Subnautica 2",
+   "summary": "Dave the Diver dives into the mysterious world of Subnautica 2 in an all-new crossover adventure. New waters, strange creatures, and unexpected discoveries await beyond the portal.",
+   "cover": {
+    "imageId": "cod32h"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    },
+    {
+     "name": "Mac"
+    },
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Dave the Diver",
+   "igdbUrl": "https://www.igdb.com/games/dave-the-diver-subnautica-2"
+  },
+  {
+   "id": "dlc-430779",
+   "igdbId": "430779",
+   "name": "Verho: Curse of Faces: Verho: Whispers of the Wind",
+   "summary": "On the shore leading to the Great City of Yariv, you meet a strange man who warns you about your fate: \"No matter the choice you make… Death awaits you.\" Verho - Whispers of the Wind expands the Dark RPG world of Yariv with a new location, secrets to explore, and fateful choices to make.",
+   "cover": {
+    "imageId": "codf4s"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Verho: Curse of Faces",
+   "igdbUrl": "https://www.igdb.com/games/verho-whispers-of-the-wind"
+  },
+  {
+   "id": "dlc-435525",
+   "igdbId": "435525",
+   "name": "Im Bann Der Dunklen Jagd: Anomaly Protocol",
+   "summary": "A DLC for Im Bann Der Dunklen Jagd adding new Solo Endless, Co-op, and Co-op Endless modes where players compare mirrored rooms to spot anomalies and survive.",
+   "cover": {
+    "imageId": "codykx"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1806451200000,
+    "human": "Q1 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Im Bann Der Dunklen Jagd",
+   "igdbUrl": "https://www.igdb.com/games/im-bann-der-dunklen-jagd-anomaly-protocol"
+  },
+  {
+   "id": "dlc-411175",
+   "igdbId": "411175",
+   "name": "Wingspan: Bird Pack - Birds of Canada",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1807747200000,
+    "human": "Apr 15, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Wingspan",
+   "igdbUrl": "https://www.igdb.com/games/wingspan-bird-pack-birds-of-canada"
+  },
+  {
+   "id": "dlc-436538",
+   "igdbId": "436538",
+   "name": "Happy Weekend Mini Fandisc Vol.02: Mizugame Hinata & Izumi Akina",
+   "summary": "",
+   "cover": {
+    "imageId": "codzrh"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1809043200000,
+    "human": "Apr 30, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Happy Weekend",
+   "igdbUrl": "https://www.igdb.com/games/happy-weekend-mini-fandisc-vol-dot-02-mizugame-hinata-and-izumi-akina"
+  },
+  {
+   "id": "dlc-434482",
+   "igdbId": "434482",
+   "name": "BlazBlue: Central Fiction - Trinity Glassfille",
+   "summary": "",
+   "cover": {
+    "imageId": "codxdb"
+   },
+   "platforms": [
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1809129600000,
+    "human": "May 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "BlazBlue: Central Fiction",
+   "igdbUrl": "https://www.igdb.com/games/blazblue-central-fiction-trinity-glassfille"
+  },
+  {
+   "id": "dlc-411173",
+   "igdbId": "411173",
+   "name": "Wingspan: Bird Pack - Birds of New Zealand",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1813190400000,
+    "human": "Jun 17, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Wingspan",
+   "igdbUrl": "https://www.igdb.com/games/wingspan-bird-pack-birds-of-new-zealand"
+  },
+  {
+   "id": "dlc-404719",
+   "igdbId": "404719",
+   "name": "Street Fighter 6: Year 4 - Bosch",
+   "summary": "",
+   "cover": {
+    "imageId": "coc6nv"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1814313600000,
+    "human": "Q2 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Street Fighter 6",
+   "igdbUrl": "https://www.igdb.com/games/street-fighter-6-year-4-bosch"
+  },
+  {
+   "id": "dlc-415188",
+   "igdbId": "415188",
+   "name": "Medieval Dynasty: The Backwood",
+   "summary": "Unleash your imagination with our new free DLC introducing The Backwood! This whole new map will be available in Creative Mode, giving you complete freedom to build, design, and misbehave. Immerse yourself in peaceful serenity or let loose and cause",
+   "cover": {
+    "imageId": "cocrrz"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1814313600000,
+    "human": "Q2 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Medieval Dynasty",
+   "igdbUrl": "https://www.igdb.com/games/medieval-dynasty-the-backwood"
+  },
+  {
+   "id": "dlc-422856",
+   "igdbId": "422856",
+   "name": "Marvel Tokon: Fighting Souls - Year 1 DLC Character: Venom",
+   "summary": "",
+   "cover": {
+    "imageId": "cod4nu"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1814313600000,
+    "human": "Q2 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Marvel Tokon: Fighting Souls",
+   "igdbUrl": "https://www.igdb.com/games/marvel-tokon-fighting-souls-year-1-dlc-character-venom"
+  },
+  {
+   "id": "dlc-431064",
+   "igdbId": "431064",
+   "name": "Hatsukoi Master Up: Funny Days",
+   "summary": "Hatsukoi Master Up's fandisc focusing on Kururugi Haruruka, which didn't get a route in the original game.",
+   "cover": {
+    "imageId": "codfjz"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1814313600000,
+    "human": "Q2 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Hatsukoi Master Up",
+   "igdbUrl": "https://www.igdb.com/games/hatsukoi-master-up-funny-days"
+  },
+  {
+   "id": "dlc-436193",
+   "igdbId": "436193",
+   "name": "Village in the Shade: Invasive Species",
+   "summary": "",
+   "cover": {
+    "imageId": "codzb9"
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    },
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1814313600000,
+    "human": "Q2 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Village in the Shade",
+   "igdbUrl": "https://www.igdb.com/games/village-in-the-shade-invasive-species"
+  },
+  {
+   "id": "dlc-439241",
+   "igdbId": "439241",
+   "name": "Minecraft Dungeons II: Illusions of Grandeur",
+   "summary": "Another thrilling quest awaits on the horizon - one full of formidable foes that will put your skills to the test!",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    },
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1814313600000,
+    "human": "Q2 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Minecraft Dungeons II",
+   "igdbUrl": "https://www.igdb.com/games/minecraft-dungeons-ii-illusions-of-grandeur"
+  },
+  {
+   "id": "dlc-407288",
+   "igdbId": "407288",
+   "name": "Captain Tsubasa II: World Fighters - DLC Character Pack 1",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1819324800000,
+    "human": "Aug 27, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Captain Tsubasa II: World Fighters",
+   "igdbUrl": "https://www.igdb.com/games/captain-tsubasa-ii-world-fighters-dlc-character-pack-1"
+  },
+  {
+   "id": "dlc-407289",
+   "igdbId": "407289",
+   "name": "Captain Tsubasa II: World Fighters - DLC Character Pack 2",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1819324800000,
+    "human": "Aug 27, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Captain Tsubasa II: World Fighters",
+   "igdbUrl": "https://www.igdb.com/games/captain-tsubasa-ii-world-fighters-dlc-character-pack-2"
+  },
+  {
+   "id": "dlc-407290",
+   "igdbId": "407290",
+   "name": "Captain Tsubasa II: World Fighters - DLC Character Pack 3",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1819324800000,
+    "human": "Aug 27, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Captain Tsubasa II: World Fighters",
+   "igdbUrl": "https://www.igdb.com/games/captain-tsubasa-ii-world-fighters-dlc-character-pack-3"
+  },
+  {
+   "id": "dlc-414447",
+   "igdbId": "414447",
+   "name": "My Hero Academia: All's Justice - DLC Character 5",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1820016000000,
+    "human": "Sep 04, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "My Hero Academia: All's Justice",
+   "igdbUrl": "https://www.igdb.com/games/my-hero-academia-alls-justice-dlc-character-5"
+  },
+  {
+   "id": "dlc-422858",
+   "igdbId": "422858",
+   "name": "Marvel Tokon: Fighting Souls - Year 1 DLC Character: Jubilee",
+   "summary": "",
+   "cover": {
+    "imageId": "cod51i"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1822262400000,
+    "human": "Q3 2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Marvel Tokon: Fighting Souls",
+   "igdbUrl": "https://www.igdb.com/games/marvel-tokon-fighting-souls-year-1-dlc-character-jubilee"
+  },
+  {
+   "id": "dlc-258822",
+   "igdbId": "258822",
+   "name": "System Purge: Hollow Point",
+   "summary": "Faced with a horrifying tragedy, you must delve into a flowering realm of memories and nightmares to save your dead lover. SYSTEM PURGE - Hollow Point is a massive expansion which adds a surreal new campaign, challenging new gamemodes, and more.",
+   "cover": {
+    "imageId": "co99z6"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "System Purge",
+   "igdbUrl": "https://www.igdb.com/games/system-purge-hollow-point"
+  },
+  {
+   "id": "dlc-275178",
+   "igdbId": "275178",
+   "name": "World of Warcraft: The Last Titan",
+   "summary": "The third of three announced expansions of the Worldsoul Saga.",
+   "cover": {
+    "imageId": "co7bkq"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "Mac"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "World of Warcraft",
+   "igdbUrl": "https://www.igdb.com/games/world-of-warcraft-the-last-titan"
+  },
+  {
+   "id": "dlc-403150",
+   "igdbId": "403150",
+   "name": "The Witcher 3: Wild Hunt - Songs of the Past",
+   "summary": "Songs of the Past is a brand-new full-fledged expansion to The Witcher 3: Wild Hunt, one of the most acclaimed role-playing games of all time.\n\nCreated in partnership with Fool’s Theory, a team comprising veteran The Witcher 3 developers, players can once again take on the role of Geralt of Rivia and embark on a brand-new adventure before heading out on the Path as Ciri in the upcoming The Witcher 4.",
+   "cover": {
+    "imageId": "coc4hk"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "The Witcher 3: Wild Hunt",
+   "igdbUrl": "https://www.igdb.com/games/the-witcher-3-wild-hunt-songs-of-the-past"
+  },
+  {
+   "id": "dlc-404709",
+   "igdbId": "404709",
+   "name": "Monster Hunter Wilds: Ascendance",
+   "summary": "Massive expansion, Monster Hunter Wilds: Ascendance has been announced!",
+   "cover": {
+    "imageId": "coc6oe"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Monster Hunter Wilds",
+   "igdbUrl": "https://www.igdb.com/games/monster-hunter-wilds-ascendance"
+  },
+  {
+   "id": "dlc-407138",
+   "igdbId": "407138",
+   "name": "Pokémon Pokopia: Part 3",
+   "summary": "",
+   "cover": {
+    "imageId": "codxdw"
+   },
+   "platforms": [
+    {
+     "name": "Nintendo Switch 2"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Pokémon Pokopia",
+   "igdbUrl": "https://www.igdb.com/games/pokemon-pokopia-part-3"
+  },
+  {
+   "id": "dlc-407143",
+   "igdbId": "407143",
+   "name": "Street Fighter 6: Additional Character - Bosch & Outfit 2 & Outfit 3 (Yasmine, Arjun, Tifa, Bosch)",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Street Fighter 6",
+   "igdbUrl": "https://www.igdb.com/games/street-fighter-6-additional-character-bosch-and-outfit-2-and-outfit-3-yasmine-arjun-tifa-bosch"
+  },
+  {
+   "id": "dlc-407144",
+   "igdbId": "407144",
+   "name": "Street Fighter 6: Additional Character - Tifa & Outfit 2",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Street Fighter 6",
+   "igdbUrl": "https://www.igdb.com/games/street-fighter-6-additional-character-tifa-and-outfit-2"
+  },
+  {
+   "id": "dlc-416127",
+   "igdbId": "416127",
+   "name": "Digimon Story: Time Stranger: Digimon Story Time Stranger: A Hero's Eternal Legacy",
+   "summary": "",
+   "cover": {
+    "imageId": "coctkj"
+   },
+   "platforms": [
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Digimon Story: Time Stranger",
+   "igdbUrl": "https://www.igdb.com/games/digimon-story-time-stranger-a-heros-eternal-legacy"
+  },
+  {
+   "id": "dlc-418583",
+   "igdbId": "418583",
+   "name": "Sid Meier's Civilization VII: Earthrise",
+   "summary": "Prepare your empire for launch in Sid Meier's Civilization VII: Earthrise. In this expansion for Civilization VII, your civ reaches for the stars as it adapts to a changing world.",
+   "cover": {
+    "imageId": "cocxh7"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PlayStation 4"
+    },
+    {
+     "name": "Linux"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    },
+    {
+     "name": "Mac"
+    },
+    {
+     "name": "Xbox One"
+    },
+    {
+     "name": "Nintendo Switch"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Sid Meier's Civilization VII",
+   "igdbUrl": "https://www.igdb.com/games/sid-meiers-civilization-vii-earthrise"
+  },
+  {
+   "id": "dlc-427617",
+   "igdbId": "427617",
+   "name": "Let's Build a Zoo: Amphibian Encounters",
+   "summary": "Ready to add a brand new AMPHIBIAN ENCOUTER to your zoos? Dive in and get your zoo ready for some new froggy friends - the amphibians are here!",
+   "cover": {
+    "imageId": "codakk"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Let's Build a Zoo",
+   "igdbUrl": "https://www.igdb.com/games/lets-build-a-zoo-amphibian-encounters"
+  },
+  {
+   "id": "dlc-436480",
+   "igdbId": "436480",
+   "name": "Raft: The Deep",
+   "summary": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past.",
+   "cover": {
+    "imageId": "codzp3"
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1830211200000,
+    "human": "2027",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "EXPANSION",
+   "parentGameName": "Raft",
+   "igdbUrl": "https://www.igdb.com/games/raft-the-deep"
+  },
+  {
+   "id": "dlc-396614",
+   "igdbId": "396614",
+   "name": "Galactic Civilizations IV: Tales of the Snathi",
+   "summary": "The Snathi have finally broken free. Scavenge the wreckage of your enemies and claim your birthright as the true heirs of the Dread Lords.",
+   "cover": {
+    "imageId": "cobutu"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1838073600000,
+    "human": "Q1 2028",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Galactic Civilizations IV",
+   "igdbUrl": "https://www.igdb.com/games/galactic-civilizations-iv-tales-of-the-snathi"
+  },
+  {
+   "id": "dlc-416131",
+   "igdbId": "416131",
+   "name": "Final Fantasy VII Revelation: Story DLC 1 - Sephiroth",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1838160000000,
+    "human": "Apr 2028",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Final Fantasy VII Revelation",
+   "igdbUrl": "https://www.igdb.com/games/final-fantasy-vii-revelation-story-dlc-1-sephiroth"
+  },
+  {
+   "id": "dlc-416132",
+   "igdbId": "416132",
+   "name": "Final Fantasy VII Revelation: Story DLC 2 - Vincent & the Turks",
+   "summary": "",
+   "cover": {
+    "imageId": ""
+   },
+   "platforms": [
+    {
+     "name": "Xbox Series X|S"
+    },
+    {
+     "name": "Nintendo Switch 2"
+    },
+    {
+     "name": "PC (Microsoft Windows)"
+    },
+    {
+     "name": "PlayStation 5"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1838160000000,
+    "human": "Apr 2028",
+    "precision": "estimated"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Final Fantasy VII Revelation",
+   "igdbUrl": "https://www.igdb.com/games/final-fantasy-vii-revelation-story-dlc-2-vincent-and-the-turks"
+  }
+ ]
+}
