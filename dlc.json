@@ -261,29 +261,6 @@
    "igdbUrl": "https://www.igdb.com/games/star-trek-voyager-across-the-unknown-dlc-4"
   },
   {
-   "id": "dlc-431850",
-   "igdbId": "431850",
-   "name": "Guild Wars: Reforged: Guild Wars: Afterlife",
-   "summary": "In Guild Wars Afterlife, you are called to the isle of Xotecha, deep within the Mists, to join the Order of the Moonless Night. The Order watches over the Unformed, a jungle of shared dreams where memory is made manifest. It is here where they serve as shepherds for wayward spirits guiding them toward reconciliation with any unresolved tragedies and regret from their lives. Any spirit who lingers in their anguish for too long risks being overtaken by their pain, causing a terrible transformation",
-   "cover": {
-    "imageId": "codlsy"
-   },
-   "platforms": [
-    {
-     "name": "PC (Microsoft Windows)"
-    }
-   ],
-   "primaryRelease": {
-    "timestamp": 1799798400000,
-    "human": "Jan 13, 2027",
-    "precision": "exact"
-   },
-   "status": "announced",
-   "releaseType": "DLC",
-   "parentGameName": "Guild Wars: Reforged",
-   "igdbUrl": "https://www.igdb.com/games/guild-wars-afterlife"
-  },
-  {
    "id": "dlc-411172",
    "igdbId": "411172",
    "name": "Wingspan: Bird Pack - Birds of the U.S.A.",
@@ -305,6 +282,29 @@
    "releaseType": "DLC",
    "parentGameName": "Wingspan",
    "igdbUrl": "https://www.igdb.com/games/wingspan-bird-pack-birds-of-the-usa"
+  },
+  {
+   "id": "dlc-431850",
+   "igdbId": "431850",
+   "name": "Guild Wars: Reforged: Guild Wars: Afterlife",
+   "summary": "In Guild Wars Afterlife, you are called to the isle of Xotecha, deep within the Mists, to join the Order of the Moonless Night. The Order watches over the Unformed, a jungle of shared dreams where memory is made manifest. It is here where they serve as shepherds for wayward spirits guiding them toward reconciliation with any unresolved tragedies and regret from their lives. Any spirit who lingers in their anguish for too long risks being overtaken by their pain, causing a terrible transformation",
+   "cover": {
+    "imageId": "codlsy"
+   },
+   "platforms": [
+    {
+     "name": "PC (Microsoft Windows)"
+    }
+   ],
+   "primaryRelease": {
+    "timestamp": 1800403200000,
+    "human": "Jan 20, 2027",
+    "precision": "exact"
+   },
+   "status": "announced",
+   "releaseType": "DLC",
+   "parentGameName": "Guild Wars: Reforged",
+   "igdbUrl": "https://www.igdb.com/games/guild-wars-afterlife"
   },
   {
    "id": "dlc-422303",
